@@ -40,18 +40,20 @@
     "url": "https://n8n.dealroute.ai",
     "icon": "https://icons.duckduckgo.com/ip3/n8n.dealroute.ai.ico",
     "slug": "orchestration-n8n",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "up",
+    "uptime": "99.90%",
+    "uptimeDay": "78.41%",
+    "uptimeWeek": "96.92%",
+    "uptimeMonth": "99.29%",
+    "uptimeYear": "99.90%",
     "time": 282,
-    "timeDay": 265,
-    "timeWeek": 163,
-    "timeMonth": 178,
+    "timeDay": 179,
+    "timeWeek": 154,
+    "timeMonth": 175,
     "timeYear": 282,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-11-28": 311
+    }
   },
   {
     "name": "Database (Supabase)",
