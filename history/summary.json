@@ -40,7 +40,7 @@
     "url": "https://n8n.dealroute.ai",
     "icon": "https://icons.duckduckgo.com/ip3/n8n.dealroute.ai.ico",
     "slug": "orchestration-n8n",
-    "status": "up",
+    "status": "down",
     "uptime": "99.50%",
     "uptimeDay": "90.66%",
     "uptimeWeek": "85.64%",
