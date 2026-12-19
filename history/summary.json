@@ -40,9 +40,9 @@
     "url": "https://n8n.dealroute.ai",
     "icon": "https://icons.duckduckgo.com/ip3/n8n.dealroute.ai.ico",
     "slug": "orchestration-n8n",
-    "status": "up",
+    "status": "down",
     "uptime": "99.39%",
-    "uptimeDay": "72.43%",
+    "uptimeDay": "72.42%",
     "uptimeWeek": "81.70%",
     "uptimeMonth": "95.08%",
     "uptimeYear": "99.39%",
@@ -56,7 +56,8 @@
       "2026-12-15": 540,
       "2026-12-16": 723,
       "2026-12-17": 71,
-      "2026-12-18": 510
+      "2026-12-18": 510,
+      "2026-12-19": 0
     }
   },
   {
