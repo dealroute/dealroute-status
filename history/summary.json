@@ -13,7 +13,7 @@
     "time": 291,
     "timeDay": 126,
     "timeWeek": 178,
-    "timeMonth": 163,
+    "timeMonth": 160,
     "timeYear": 291,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 567,
     "timeDay": 453,
     "timeWeek": 477,
-    "timeMonth": 540,
+    "timeMonth": 538,
     "timeYear": 567,
     "dailyMinutesDown": {}
   },
@@ -42,14 +42,14 @@
     "slug": "orchestration-n8n",
     "status": "up",
     "uptime": "99.00%",
-    "uptimeDay": "43.57%",
+    "uptimeDay": "47.11%",
     "uptimeWeek": "67.65%",
     "uptimeMonth": "91.85%",
     "uptimeYear": "99.00%",
     "time": 279,
-    "timeDay": 173,
+    "timeDay": 165,
     "timeWeek": 227,
-    "timeMonth": 222,
+    "timeMonth": 221,
     "timeYear": 279,
     "dailyMinutesDown": {
       "2026-11-28": 311,
@@ -76,7 +76,7 @@
     "time": 138,
     "timeDay": 61,
     "timeWeek": 88,
-    "timeMonth": 99,
+    "timeMonth": 100,
     "timeYear": 138,
     "dailyMinutesDown": {}
   }
