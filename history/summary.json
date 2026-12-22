@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 291,
-    "timeDay": 126,
-    "timeWeek": 178,
-    "timeMonth": 160,
+    "timeDay": 123,
+    "timeWeek": 157,
+    "timeMonth": 162,
     "timeYear": 291,
     "dailyMinutesDown": {}
   },
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 567,
-    "timeDay": 453,
-    "timeWeek": 477,
-    "timeMonth": 538,
-    "timeYear": 567,
+    "time": 568,
+    "timeDay": 816,
+    "timeWeek": 530,
+    "timeMonth": 547,
+    "timeYear": 568,
     "dailyMinutesDown": {}
   },
   {
@@ -40,16 +40,16 @@
     "url": "https://n8n.dealroute.ai",
     "icon": "https://icons.duckduckgo.com/ip3/n8n.dealroute.ai.ico",
     "slug": "orchestration-n8n",
-    "status": "up",
-    "uptime": "99.00%",
-    "uptimeDay": "47.11%",
+    "status": "down",
+    "uptime": "99.01%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "67.65%",
     "uptimeMonth": "91.85%",
-    "uptimeYear": "99.00%",
+    "uptimeYear": "99.01%",
     "time": 279,
-    "timeDay": 165,
-    "timeWeek": 227,
-    "timeMonth": 221,
+    "timeDay": 0,
+    "timeWeek": 224,
+    "timeMonth": 226,
     "timeYear": 279,
     "dailyMinutesDown": {
       "2026-11-28": 311,
@@ -59,7 +59,8 @@
       "2026-12-18": 510,
       "2026-12-19": 533,
       "2026-12-20": 779,
-      "2026-12-21": 105
+      "2026-12-21": 105,
+      "2026-12-22": 0
     }
   },
   {
@@ -74,9 +75,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 138,
-    "timeDay": 61,
+    "timeDay": 111,
     "timeWeek": 88,
-    "timeMonth": 100,
+    "timeMonth": 102,
     "timeYear": 138,
     "dailyMinutesDown": {}
   }
